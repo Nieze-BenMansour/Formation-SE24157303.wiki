@@ -8,4 +8,31 @@ Install packages dans le projet de DbContext:
 # Etape 2 :
 Install packages dans le projet qui utiliser le DbContext (généralement ça sera le projet console ou bien le projet API):
 Microsoft.EntityFrameworkCore.Tools
- 
+
+# Etape 3 :
+Mettre en place la classe context :
+
+``` CShapr
+public class SalesContext : DbContext
+{
+    public SalesContext()
+    {
+        
+    }
+
+    public SalesContext(DbContextOptions options) : base(options)
+    {
+
+    }
+
+    protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+    {
+        if (!optionsBuilder.IsConfigured)
+        {
+            optionsBuilder.UseSqlServer("Integrated Security=SSPI;Persist Security Info=False;Initial Catalog=SalesDb;Data Source=LAPTOP-UR7S8C4K;Encrypt=False");
+        }
+    }
+
+    public DbSet<Client> ClientDbSet { get; set; }
+}
+```
