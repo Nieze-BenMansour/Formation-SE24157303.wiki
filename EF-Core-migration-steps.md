@@ -12,7 +12,7 @@ Microsoft.EntityFrameworkCore.Tools
 # Etape 3 :
 Mettre en place la classe context :
 
-``` CShapr
+``` CSharp
 public class SalesContext : DbContext
 {
     public SalesContext()
