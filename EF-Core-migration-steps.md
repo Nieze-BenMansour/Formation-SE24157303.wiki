@@ -44,3 +44,15 @@ Sous Outils -> Nuget Package Manager -> Package Manager Console
 Choisir le projet qui contient la classe context comme projet par défaut :
 
 ![image](https://github.com/user-attachments/assets/5cc91fe0-4f70-4405-90ff-68b913b2bb3b)
+
+# Etape 6 :
+Tapez la commande (le nom de la migration est en PascalCase) : Add-Migration "LeNomDelaMigration"
+Une classe va être generer avec le nom "LeNomDelaMigration" qui contiendra deux méthodes Up and Down : 
+
+![image](https://github.com/user-attachments/assets/c4974998-694b-491d-a291-dc293501d78f)
+
+Aussi au niveau de l'exploirateure des solutions :
+![image](https://github.com/user-attachments/assets/48b743ab-d525-4ab9-a6ad-15ad501498a6)
+
+
+
