@@ -52,7 +52,14 @@ Une classe va être generer avec le nom "LeNomDelaMigration" qui contiendra deux
 ![image](https://github.com/user-attachments/assets/c4974998-694b-491d-a291-dc293501d78f)
 
 Aussi au niveau de l'exploirateure des solutions :
+
 ![image](https://github.com/user-attachments/assets/48b743ab-d525-4ab9-a6ad-15ad501498a6)
+
+Etape 7 :
+
+Tapez la commande : Update-Database
+
+Puis vous examinez les changements au niveau de la base de données.
 
 
 
