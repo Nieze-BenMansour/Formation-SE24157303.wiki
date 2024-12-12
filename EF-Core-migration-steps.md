@@ -36,3 +36,11 @@ public class SalesContext : DbContext
     public DbSet<Client> ClientDbSet { get; set; }
 }
 ```
+
+# Etape 4 :
+Sous Outils -> Nuget Package Manager -> Package Manager Console 
+
+# Etape 5 : 
+Choisir le projet qui contient la classe context comme projet par défaut :
+
+![image](https://github.com/user-attachments/assets/5cc91fe0-4f70-4405-90ff-68b913b2bb3b)
