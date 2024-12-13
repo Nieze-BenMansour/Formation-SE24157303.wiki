@@ -1,4 +1,5 @@
-  <ListBox.ItemTemplate>
+```xml 
+ <ListBox.ItemTemplate>
         <DataTemplate>
             <StackPanel Orientation="Horizontal">
                 <TextBlock Text="{Binding Nom}" Margin="5,0" FontWeight="Bold" />
@@ -8,3 +9,4 @@
         </DataTemplate>
     </ListBox.ItemTemplate>
 </ListBox>
+```
